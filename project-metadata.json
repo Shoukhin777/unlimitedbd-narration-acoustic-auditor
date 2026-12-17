@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-narration-acoustic-auditor",
+  "title": "UnlimitedBD Narration Acoustic Auditor",
+  "summary": "Measure speech-track loudness variation, long quiet intervals and clipping indicators from PCM samples without claiming a subjective voice naturalness score.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library; separately installed FFmpeg and FFprobe for media mode",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Synthetic JSON example schema or trusted local media",
+    "outputs": "Deterministic JSON review evidence (timing benchmark measurements vary); no external side effects.",
+    "limitations": "Measures signal-level proxies, not pronunciation, language fluency, emotion, prosody quality or naturalness. A clean signal does not establish human-sounding narration. Silence may be intentional. Media mode uses only trusted local files up to 512 MiB, installed FFmpeg/FFprobe, and bounded sample windows (generally first 30 seconds; native frames capped at 1800). No video upload or modification. External FFmpeg distribution licenses apply."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json",
+    "media_io.py",
+    "fixtures.py"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "narration",
+    "audio-analysis",
+    "speech-quality",
+    "pcm",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Narration",
+    "#AudioAnalysis",
+    "#SpeechQuality",
+    "#Pcm",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Measure speech-track loudness variation, long quiet intervals and clipping indicators from PCM samples without claiming a subjective voice naturalness score. Measures signal-level proxies, not pronunciation, language fluency, emotion, prosody quality or naturalness. A clean signal does not establish human-sounding narration. Silence may be intentional.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

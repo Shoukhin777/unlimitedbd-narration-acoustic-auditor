@@ -1,0 +1,9 @@
+# UnlimitedBD Narration Acoustic Auditor
+
+> Measure speech-track loudness variation, long quiet intervals and clipping indicators from PCM samples without claiming a subjective voice naturalness score.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+Measures signal-level proxies, not pronunciation, language fluency, emotion, prosody quality or naturalness. A clean signal does not establish human-sounding narration. Silence may be intentional.
